@@ -1,5 +1,5 @@
 window.PERSONAL_NOTIFICATIONS={
-  updatedAt:"2026-12-01T10:02:36+09:00",
+  updatedAt:"2026-12-16T09:57:56+09:00",
   groups:[
     {
       id:"xxl-woofia",
@@ -8,7 +8,7 @@ window.PERSONAL_NOTIFICATIONS={
       source:"@XXLWOOFIA",
       redeemPath:"游戏左侧「设置」→「其他」→「兑换码」→「兑换」",
       items:[
-        {code:"NAJ6J7TQYU3NYE4",reward:"",expiresAt:"2026-12-16T00:59:00+09:00",publishedAt:"2026-11-20",sourceType:"official"},
+        {code:"KALMJGTQQV99QNL",reward:"",expiresAt:"2027-01-01T00:59:00+09:00",publishedAt:"2026-12-11",sourceType:"official"},
       ]
     }
   ]
